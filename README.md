@@ -22,5 +22,5 @@ Recent merged contributions:
 - [svelte](https://github.com/sveltejs/svelte/pull/18477) · 90.2k stars
 - [deer-flow](https://github.com/bytedance/deer-flow/pull/8618) · 86.1k stars
 - [mem0](https://github.com/mem0ai/mem0/pull/5957) · 70k stars
-- [astro](https://github.com/withastro/astro/pull/17515) · 64.4k stars
+- [astro](https://github.com/withastro/astro/pull/17515) · 64.5k stars
 <!-- OSS:END -->
