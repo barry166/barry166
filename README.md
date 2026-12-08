@@ -17,10 +17,10 @@ My [blog](https://solkatt.me/) covers AI coding workflows, agent practice, front
 Recent merged contributions:
 
 <!-- OSS:START -->
-- [freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp/pull/69714) · 459.9k stars
+- [freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp/pull/69714) · 460k stars
 - [storybook](https://github.com/storybookjs/storybook/pull/36294) · 91.9k stars
 - [svelte](https://github.com/sveltejs/svelte/pull/18477) · 90.3k stars
-- [deer-flow](https://github.com/bytedance/deer-flow/pull/8618) · 86.2k stars
-- [mem0](https://github.com/mem0ai/mem0/pull/5957) · 70.1k stars
-- [astro](https://github.com/withastro/astro/pull/17515) · 64.5k stars
+- [deer-flow](https://github.com/bytedance/deer-flow/pull/8947) · 86.2k stars
+- [mem0](https://github.com/mem0ai/mem0/pull/5957) · 70.2k stars
+- [astro](https://github.com/withastro/astro/pull/17515) · 64.6k stars
 <!-- OSS:END -->
