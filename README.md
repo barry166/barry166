@@ -18,9 +18,9 @@ Recent merged contributions:
 
 <!-- OSS:START -->
 - [freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp/pull/69714) · 460.3k stars
-- [storybook](https://github.com/storybookjs/storybook/pull/36294) · 91.9k stars
+- [storybook](https://github.com/storybookjs/storybook/pull/36294) · 92k stars
 - [svelte](https://github.com/sveltejs/svelte/pull/18477) · 90.2k stars
 - [deer-flow](https://github.com/bytedance/deer-flow/pull/8947) · 86.6k stars
-- [mem0](https://github.com/mem0ai/mem0/pull/5957) · 70.6k stars
-- [astro](https://github.com/withastro/astro/pull/17515) · 64.6k stars
+- [mem0](https://github.com/mem0ai/mem0/pull/5957) · 70.7k stars
+- [astro](https://github.com/withastro/astro/pull/17515) · 64.7k stars
 <!-- OSS:END -->
